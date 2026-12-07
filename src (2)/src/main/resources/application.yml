@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+llm:
+  active-provider: ${ACTIVE_LLM_PROVIDER:internal}
+  providers:
+    openai:
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com/v1/chat/completions}
+      api-key: ${OPENAI_API_KEY:}
+      timeout: 5s
+      retries: 2
+    internal:
+      base-url: ${INTERNAL_LLM_URL:http://localhost:8080/v1/mock}
+      timeout: 2s
+      retries: 1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus

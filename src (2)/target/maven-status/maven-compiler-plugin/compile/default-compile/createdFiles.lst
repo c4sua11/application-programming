@@ -1,0 +1,14 @@
+com\bank\classification\controller\RequestClassificationController.class
+com\bank\classification\dto\LlmRequest$Builder.class
+com\bank\classification\dto\LlmRequest.class
+com\bank\classification\llm\LlmClient.class
+com\bank\classification\dto\LlmResponse.class
+com\bank\classification\config\LlmProperties.class
+com\bank\classification\dto\CustomerRequestDto.class
+com\bank\classification\BankClassificationApplication.class
+com\bank\classification\config\LlmProperties$ProviderConfig.class
+com\bank\classification\llm\ExternalLlmClient.class
+com\bank\classification\llm\InternalLlmClient.class
+com\bank\classification\service\RequestClassificationService.class
+com\bank\classification\llm\AiGateway.class
+com\bank\classification\dto\ClassificationResponseDto.class
